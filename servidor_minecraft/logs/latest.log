@@ -1,0 +1,79 @@
+[05:03:47] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[05:03:49] [ServerMain/INFO]: Loaded 7 recipes
+[05:03:49] [ServerMain/INFO]: Loaded 1271 advancements
+[05:03:50] [Server thread/INFO]: Starting minecraft server version 1.20.1
+[05:03:50] [Server thread/INFO]: Loading properties
+[05:03:50] [Server thread/INFO]: Default game type: SURVIVAL
+[05:03:50] [Server thread/INFO]: Generating keypair
+[05:03:50] [Server thread/INFO]: Starting Minecraft server on *:25565
+[05:03:50] [Server thread/INFO]: Using epoll channel type
+[05:03:50] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[05:03:50] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[05:03:50] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[05:03:50] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[05:03:50] [Server thread/INFO]: Preparing level "world"
+[05:03:55] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[05:03:56] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[05:03:56] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[05:03:57] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[05:03:57] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[05:03:57] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[05:03:58] [Worker-Main-3/INFO]: Preparing spawn area: 0%
+[05:03:58] [Worker-Main-2/INFO]: Preparing spawn area: 1%
+[05:03:59] [Worker-Main-3/INFO]: Preparing spawn area: 1%
+[05:03:59] [Worker-Main-2/INFO]: Preparing spawn area: 2%
+[05:04:00] [Worker-Main-3/INFO]: Preparing spawn area: 2%
+[05:04:00] [Worker-Main-2/INFO]: Preparing spawn area: 4%
+[05:04:01] [Worker-Main-3/INFO]: Preparing spawn area: 4%
+[05:04:01] [Worker-Main-3/INFO]: Preparing spawn area: 6%
+[05:04:02] [Worker-Main-3/INFO]: Preparing spawn area: 7%
+[05:04:02] [Worker-Main-1/INFO]: Preparing spawn area: 8%
+[05:04:03] [Worker-Main-2/INFO]: Preparing spawn area: 9%
+[05:04:03] [Worker-Main-2/INFO]: Preparing spawn area: 11%
+[05:04:04] [Worker-Main-1/INFO]: Preparing spawn area: 13%
+[05:04:04] [Worker-Main-2/INFO]: Preparing spawn area: 15%
+[05:04:05] [Worker-Main-1/INFO]: Preparing spawn area: 16%
+[05:04:05] [Worker-Main-2/INFO]: Preparing spawn area: 18%
+[05:04:06] [Worker-Main-1/INFO]: Preparing spawn area: 21%
+[05:04:06] [Worker-Main-3/INFO]: Preparing spawn area: 22%
+[05:04:07] [Worker-Main-1/INFO]: Preparing spawn area: 23%
+[05:04:07] [Worker-Main-1/INFO]: Preparing spawn area: 26%
+[05:04:08] [Worker-Main-3/INFO]: Preparing spawn area: 28%
+[05:04:08] [Worker-Main-2/INFO]: Preparing spawn area: 30%
+[05:04:09] [Worker-Main-1/INFO]: Preparing spawn area: 32%
+[05:04:09] [Worker-Main-3/INFO]: Preparing spawn area: 33%
+[05:04:10] [Worker-Main-3/INFO]: Preparing spawn area: 36%
+[05:04:10] [Worker-Main-2/INFO]: Preparing spawn area: 38%
+[05:04:11] [Worker-Main-3/INFO]: Preparing spawn area: 41%
+[05:04:11] [Worker-Main-3/INFO]: Preparing spawn area: 43%
+[05:04:12] [Worker-Main-1/INFO]: Preparing spawn area: 46%
+[05:04:12] [Worker-Main-2/INFO]: Preparing spawn area: 48%
+[05:04:13] [Worker-Main-3/INFO]: Preparing spawn area: 51%
+[05:04:13] [Worker-Main-1/INFO]: Preparing spawn area: 54%
+[05:04:14] [Worker-Main-1/INFO]: Preparing spawn area: 56%
+[05:04:14] [Worker-Main-3/INFO]: Preparing spawn area: 59%
+[05:04:15] [Worker-Main-3/INFO]: Preparing spawn area: 62%
+[05:04:15] [Worker-Main-1/INFO]: Preparing spawn area: 65%
+[05:04:16] [Worker-Main-2/INFO]: Preparing spawn area: 68%
+[05:04:16] [Worker-Main-2/INFO]: Preparing spawn area: 69%
+[05:04:17] [Worker-Main-1/INFO]: Preparing spawn area: 72%
+[05:04:17] [Worker-Main-3/INFO]: Preparing spawn area: 75%
+[05:04:18] [Worker-Main-1/INFO]: Preparing spawn area: 79%
+[05:04:18] [Worker-Main-1/INFO]: Preparing spawn area: 82%
+[05:04:19] [Worker-Main-2/INFO]: Preparing spawn area: 84%
+[05:04:19] [Worker-Main-1/INFO]: Preparing spawn area: 86%
+[05:04:20] [Worker-Main-1/INFO]: Preparing spawn area: 89%
+[05:04:20] [Worker-Main-2/INFO]: Preparing spawn area: 93%
+[05:04:21] [Worker-Main-3/INFO]: Preparing spawn area: 96%
+[05:04:21] [Server thread/INFO]: Time elapsed: 25901 ms
+[05:04:21] [Server thread/INFO]: Done (31.456s)! For help, type "help"
+[05:04:57] [Server thread/INFO]: 110alcorte[/127.85.189.120:46991] logged in with entity id 542 at (-7.5, 77.0, -6.5)
+[05:04:57] [Server thread/INFO]: 110alcorte joined the game
+[05:06:26] [Server thread/INFO]: Made 110alcorte a server operator
+[05:07:11] [Server thread/INFO]: [110alcorte: Set own game mode to Spectator Mode]
+[05:07:19] [Server thread/WARN]: 110alcorte moved too quickly! -13.064701863043297,0.0,0.0
+[05:07:23] [Server thread/INFO]: [110alcorte: Set own game mode to Survival Mode]
+[05:07:37] [Server thread/INFO]: [110alcorte: Set own game mode to Spectator Mode]
+[05:07:50] [Server thread/INFO]: [110alcorte: Set own game mode to Creative Mode]
+[05:08:59] [Server thread/INFO]: 110alcorte lost connection: Disconnected
+[05:08:59] [Server thread/INFO]: 110alcorte left the game
